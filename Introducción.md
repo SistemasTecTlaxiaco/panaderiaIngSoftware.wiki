@@ -1,0 +1,2 @@
+#INTRODUCCIÓN
+### Al final de cada proyecto se debe de juntar las diferentes documentaciones que se realizaron durante todo el proceso de desarrollo, esto es para hacer entrega al al cliente. Es por eso que en este documento final, se reunió toda la documentaciones realizadas durante diferentes semestres para. A continuación se muestra a detalle cada una de las actividades que se realizaron, como también se anexan actividades realizadas. 
