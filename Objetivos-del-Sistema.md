@@ -1,4 +1,4 @@
-# OBJ-01 GESTIONAR DATOS DEL ADMINISTRADOR
+## OBJ-01 GESTIONAR DATOS DEL ADMINISTRADOR
 <table>
   <tr>
     <td>OBJ-01</td>
@@ -18,7 +18,7 @@
   </tr>
 </table>
 
-# OBJ-02 GESTIONAR DATOS DEL USUARIO
+## OBJ-02 GESTIONAR DATOS DEL USUARIO
 <table>
   <tr>
     <td>OBJ-02</td>
@@ -38,7 +38,7 @@
   </tr>
 </table>
 
-# OBJ-03 GESTIONAR DATOS DEL PRODUCTO
+## OBJ-03 GESTIONAR DATOS DEL PRODUCTO
 <table>
   <tr>
     <td>OBJ-03</td>
@@ -58,7 +58,7 @@
   </tr>
 </table>
 
-# OBJ-04 GESTIONAR PEDIDO
+## OBJ-04 GESTIONAR PEDIDO
 <table>
   <tr>
     <td>OBJ-04</td>
@@ -78,7 +78,7 @@
   </tr>
 </table>
 
-# OBJ-05 GESTIONAR UBICACIÓN
+## OBJ-05 GESTIONAR UBICACIÓN
 <table>
   <tr>
     <td>OBJ-05</td>
