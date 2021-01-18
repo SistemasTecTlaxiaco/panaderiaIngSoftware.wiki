@@ -1,0 +1,2 @@
+#Descripción del Sistema 
+<p>EL sistema es creado para una panadería de la Heroica ciudad de Tlaxiaco, la finalidad es agilizar los procesos de pedidos para dicha panadería ya que tradicionalmente lo realizaban mediante llamadas telefónicas o por WhatsApp. La aplicación tienen un acceso mediante correo y contraseña, esto para tener una mejor seguridad. Los usuarios pueden escoger los productos y realizar sus pedidos. Y el dueño de la panadería recibirá dicho pedido.</p>
