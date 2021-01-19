@@ -1,3 +1,4 @@
+## REQUISITOS FINCIONALES
 ![RF](https://github.com/marcy900/panaderiaIngSoftware/blob/desarrollo/wiki_Imges/Req_F.JPG)
 <table>
 </table>
@@ -38,7 +39,7 @@
 </table>
 
 ## RF-08 REGISTROS DE DATOS DEL ADMINISTRADOR
-https://github.com/marcy900/panaderiaIngSoftware/blob/desarrollo/wiki_Imges/RF-08.JPG
+![RF-08](https://github.com/marcy900/panaderiaIngSoftware/blob/desarrollo/wiki_Imges/RF-08.JPG)
 <table>
 </table>
 
@@ -47,7 +48,7 @@ https://github.com/marcy900/panaderiaIngSoftware/blob/desarrollo/wiki_Imges/RF-0
 <table>
 </table>
 
-RF-10 ELIMINAR PRODCTOS
+## RF-10 ELIMINAR PRODCTOS
 ![RF-10](https://github.com/marcy900/panaderiaIngSoftware/blob/desarrollo/wiki_Imges/RF-10.JPG)
 <table>
 </table>
