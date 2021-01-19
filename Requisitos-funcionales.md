@@ -3,16 +3,12 @@
 </table>
 
 ## RF-01 REGISTROS DE DATOS DEL USUARIO
-<br>
 ![RF-01](https://github.com/marcy900/panaderiaIngSoftware/blob/desarrollo/wiki_Imges/RF-01.JPG)
-<br>
 <table>
 </table>
 
 ## RF-02 ELIMINAR DATOS DEL USUARIO 
-<br>
 ![RF-02](https://github.com/marcy900/panaderiaIngSoftware/blob/desarrollo/wiki_Imges/RF-02.JPG)
-<br>
 <table>
 </table>
 
@@ -20,6 +16,7 @@
 ![RF-03](https://github.com/marcy900/panaderiaIngSoftware/blob/desarrollo/wiki_Imges/RF-03.JPG)
 <table>
 </table>
+
 ## RF-04 EDITAR DATOS DEL USUARIO
 ![RF-04](https://github.com/marcy900/panaderiaIngSoftware/blob/desarrollo/wiki_Imges/RF-04.JPG)
 <table>
