@@ -1,0 +1,1 @@
+![diagrama de clases](https://github.com/marcy900/panaderiaIngSoftware/blob/desarrollo/wiki_Imges/diagramaclases.jpg)
