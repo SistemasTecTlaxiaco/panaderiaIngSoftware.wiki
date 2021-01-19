@@ -22,24 +22,7 @@
 </table>
 
 ## OBJ-03 GESTIONAR DATOS DEL PRODUCTO
-<table>
-  <tr>
-    <td>OBJ-03</td>
-    <td>Gestionar datos del producto.</td>
-  </tr>
-  <tr>
-    <td>Descripción</td>
-    <td>Hacer un sistema que registre los datos de todos los productos.</td>
-  </tr>
-  <tr>
-    <td>Estabilidad</td>
-    <td>Alta</td>
-  </tr>
-  <tr>
-    <td>Comentario</td>
-    <td>Ninguno</td>
-  </tr>
-</table>
+![Objetivo 3.](https://github.com/marcy900/panaderiaIngSoftware/blob/desarrollo/wiki_Imges/obj-03.JPG)
 
 ## OBJ-04 GESTIONAR PEDIDO
 <table>
