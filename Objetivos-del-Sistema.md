@@ -25,23 +25,8 @@
 ![Objetivo 3.](https://github.com/marcy900/panaderiaIngSoftware/blob/desarrollo/wiki_Imges/obj-03.JPG)
 
 ## OBJ-04 GESTIONAR PEDIDO
+![obj-04](https://github.com/marcy900/panaderiaIngSoftware/blob/desarrollo/wiki_Imges/Obj-04.PNG)
 <table>
-  <tr>
-    <td>OBJ-04</td>
-    <td>Gestionar pedidos.</td>
-  </tr>
-  <tr>
-    <td>Descripción</td>
-    <td>Hacer un sistema que pueda solicitar pedidos.</td>
-  </tr>
-  <tr>
-    <td>Estabilidad</td>
-    <td>Alta</td>
-  </tr>
-  <tr>
-    <td>Comentario</td>
-    <td>Ninguno</td>
-  </tr>
 </table>
 
 ## OBJ-05 GESTIONAR UBICACIÓN
