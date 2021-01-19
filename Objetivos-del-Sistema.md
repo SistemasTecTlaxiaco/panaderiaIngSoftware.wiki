@@ -1,22 +1,5 @@
-## OBJ-01 GESTIONAR DATOS DEL ADMINISTRADOR
-<table>
-  <tr>
-    <td>OBJ-01</td>
-    <td>Gestionar datos del administrador.</td>
-  </tr>
-  <tr>
-    <td>Descripción</td>
-    <td>Hacer un sistema que registre los datos de todos los administradores.</td>
-  </tr>
-  <tr>
-    <td>Estabilidad</td>
-    <td>Alta</td>
-  </tr>
-  <tr>
-    <td>Comentario</td>
-    <td>Ninguno</td>
-  </tr>
-</table>
+##  OBJ-01 GESTIONAR DATOS DEL ADMINISTRADOR
+![Objetivo 01.](https://github.com/marcy900/panaderiaIngSoftware/blob/desarrollo/wiki_Imges/obj-01.JPG)
 
 ## OBJ-02 GESTIONAR DATOS DEL USUARIO
 <table>
