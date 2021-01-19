@@ -25,9 +25,7 @@
 ![Objetivo 3.](https://github.com/marcy900/panaderiaIngSoftware/blob/desarrollo/wiki_Imges/obj-03.JPG)
 
 ## OBJ-04 GESTIONAR PEDIDO
-![obj-04](https://github.com/marcy900/panaderiaIngSoftware/blob/desarrollo/wiki_Imges/Obj-04.PNG)
-<table>
-</table>
+![obj-04](https://github.com/marcy900/panaderiaIngSoftware/blob/desarrollo/wiki_Imges/obj-04.JPG)
 
 ## OBJ-05 GESTIONAR UBICACIÓN
 ![Objetivo 5,](https://github.com/marcy900/panaderiaIngSoftware/blob/desarrollo/wiki_Imges/obj-05.JPG)
