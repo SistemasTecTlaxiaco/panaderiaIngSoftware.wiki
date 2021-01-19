@@ -45,21 +45,4 @@
 </table>
 
 ## OBJ-05 GESTIONAR UBICACIÓN
-<table>
-  <tr>
-    <td>OBJ-05</td>
-    <td>Gestionar ubicación.</td>
-  </tr>
-  <tr>
-    <td>Descripción</td>
-    <td>Hacer un sistema que muestre la ubicación actual de la panadería.</td>
-  </tr>
-  <tr>
-    <td>Estabilidad</td>
-    <td>Alta</td>
-  </tr>
-  <tr>
-    <td>Comentario</td>
-    <td>Ninguno</td>
-  </tr>
-</table>
+![Objetivo 5,](https://github.com/marcy900/panaderiaIngSoftware/blob/desarrollo/wiki_Imges/obj-05.JPG)
