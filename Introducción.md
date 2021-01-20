@@ -1,4 +1,5 @@
-#INTRODUCCIÓN
+# INTRODUCCIÓN
+
 <p>Al final de cada proyecto se debe de juntar las diferentes documentaciones que se realizaron durante todo el proceso de desarrollo, esto es para hacer entrega al al cliente. Es por eso que en este documento final, se reunió toda la documentaciones realizadas durante diferentes semestres que fueron el DRS y  DRA. </p>
 <p>En el presente documento se describen cada una de las actividades que se realizaron durante todo el desarrollo del proyecto, en este caso un sistema de pedidos para una panadería, en el que al cliente le será más fácil realizar sus pedidos porque no será necesario ir hasta el lugar donde se vende, sino que a través de la aplicación lo podrá realizar de una manera mas rápida. 
 Cada una de las tareas que se muestran a continuación se realizaron para tener una mejor gestión durante todo el proceso de la elaboración del proyecto, ya que cada una de las actividades es de gran ayuda e importante para tener una mejor organización y control del desarrollo del sistema. En este documento se logra visualizar las tareas que se realizaron en cada fase del proyecto. 
