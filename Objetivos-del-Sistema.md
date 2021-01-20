@@ -1,31 +1,14 @@
 ##  OBJ-01 GESTIONAR DATOS DEL ADMINISTRADOR
-![Objetivo 01.](https://github.com/marcy900/panaderiaIngSoftware/blob/desarrollo/wiki_Imges/obj-01.JPG)
+![Objetivo 01.](https://github.com/marcy900/panaderiaIngSoftware/blob/desarrollo/wiki_Imges/Obj/Obj.01.JPG)
 
 ## OBJ-02 GESTIONAR DATOS DEL USUARIO
-<table>
-  <tr>
-    <td>OBJ-02</td>
-    <td>Gestionar datos del usuario.</td>
-  </tr>
-  <tr>
-    <td>Descripción</td>
-    <td>Hacer un sistema que registre los datos de todos los usuarios.</td>
-  </tr>
-  <tr>
-    <td>Estabilidad</td>
-    <td>Alta</td>
-  </tr>
-  <tr>
-    <td>Comentario</td>
-    <td>Ninguno</td>
-  </tr>
-</table>
+![Objetivo 01.](https://github.com/marcy900/panaderiaIngSoftware/blob/desarrollo/wiki_Imges/Obj/Obj.02.JPG)
 
 ## OBJ-03 GESTIONAR DATOS DEL PRODUCTO
-![Objetivo 3.](https://github.com/marcy900/panaderiaIngSoftware/blob/desarrollo/wiki_Imges/obj-03.JPG)
+![Objetivo 3.](https://github.com/marcy900/panaderiaIngSoftware/blob/desarrollo/wiki_Imges/Obj/Obj.03.JPG)
 
 ## OBJ-04 GESTIONAR PEDIDO
-![obj-04](https://github.com/marcy900/panaderiaIngSoftware/blob/desarrollo/wiki_Imges/obj-04.JPG)
+![obj-04](https://github.com/marcy900/panaderiaIngSoftware/blob/desarrollo/wiki_Imges/Obj/Obj.04.JPG)
 
 ## OBJ-05 GESTIONAR UBICACIÓN
-![Objetivo 5,](https://github.com/marcy900/panaderiaIngSoftware/blob/desarrollo/wiki_Imges/obj-05.JPG)
+![Objetivo 5,](https://github.com/marcy900/panaderiaIngSoftware/blob/desarrollo/wiki_Imges/Obj/Obj.05.JPG)
