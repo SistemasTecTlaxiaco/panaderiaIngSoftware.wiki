@@ -1,3 +1,5 @@
+## Bienvenido a la WIKI de SVM
+
 <h1 align="center">PROYECTO SISTEMA DE CONTROL DE PEDIDOS DE UNA PANADERÍA</h1>
 <h1 align="center">DOCUMENTACIÓN FINAL DEL PROYECTO</h1>
 <h1 align="center">15 DE ENERO DE 2021</h1>
