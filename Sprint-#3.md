@@ -1,3 +1,5 @@
+<h2 align="center">VENTANA DE PRODUCTOS</h2>
+
 ## DISEÑO
 
 ![d](https://github.com/marcy900/panaderiaIngSoftware/blob/desarrollo/wiki_Imges/Sprint03/PRODUCTO.JPG)
