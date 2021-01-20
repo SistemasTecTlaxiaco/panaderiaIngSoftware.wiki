@@ -1,2 +1,17 @@
-#Descripción del Sistema 
-<p>EL sistema es creado para una panadería de la Heroica ciudad de Tlaxiaco, la finalidad es agilizar los procesos de pedidos para dicha panadería ya que tradicionalmente lo realizaban mediante llamadas telefónicas o por WhatsApp. La aplicación tienen un acceso mediante correo y contraseña, esto para tener una mejor seguridad. Los usuarios pueden escoger los productos y realizar sus pedidos. Y el dueño de la panadería recibirá dicho pedido.</p>
+En el sistema pueden acceder de dos formas, administrador y cliente.
+
+### Cliente:
+
+La aplicación le dará el privilegio al cliente de registrarse (consultar, buscar, eliminar y
+actualizar), editar sus datos y eliminar su cuenta.
+El sistema le muestra al cliente un módulo para visualizar productos mostrando nombre, precio
+de cada uno. También le dará la oportunidad de realizar pedidos, puede ver la ubicación e
+interactuar con el administrador.
+
+### Administrado:
+
+La aplicación le dará el privilegio al administrador de registrarse (consultar, buscar, eliminar y
+actualizar), editar sus datos y eliminar su cuenta El software le permitirá al Administrador
+controlar la información de cada producto subiendo las veces que se requiera productos nuevos
+(eliminar, modificar, visualizar y actualizar), ver ubicación y modificar información de la
+panadería.
