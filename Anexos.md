@@ -3,11 +3,11 @@ Tlaxiaco Oaxaca a 10 de enero del 2021
 
 
 Puntos de discusión 
-1.- Presentar lo que se tiene de análisis del proyecto.
-2.- El cliente toma las decisiones que mas le favorezcan y pide cambios si es necesario.
-3.- Ajustar modificaciones.
-4.- Se acuerda fechas de revisión y próximas reuniones.
-5.- Solicitar formas de cada uno de los participantes. 
+1. Presentar lo que se tiene de análisis del proyecto.
+2. El cliente toma las decisiones que mas le favorezcan y pide cambios si es necesario.
+3. Ajustar modificaciones.
+4. Se acuerda fechas de revisión y próximas reuniones.
+5. Solicitar formas de cada uno de los participantes. 
 
 Orden del día 
 * Presentar lo que se tiene del análisis del proyecto.
