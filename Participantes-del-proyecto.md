@@ -1,4 +1,4 @@
-#PARTICIPANTES DEL PROYECTO
+# PARTICIPANTES DEL PROYECTO
 
 <table aling="center">
   <tr>
