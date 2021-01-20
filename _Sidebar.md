@@ -12,7 +12,7 @@
 ## [CASOS DE USO DEL SISTEMA](https://github.com/marcy900/panaderiaIngSoftware/wiki/Casos-de-uso-del-sistema)
 ## [REQUISITOS NO FUNCIONALES](https://github.com/marcy900/panaderiaIngSoftware/wiki/Requisitos-no-fncionales)
 ## [MATRIZ DE RASTREABILIDAD OBJETIVOS/REQUISITOS](https://github.com/marcy900/panaderiaIngSoftware/wiki/Matriz-de-rastreabilidad)
-## [CONTRATO DE INICIO DE LANZAMIENTO DE PROYECTO]( )
+## [CONTRATO DE INICIO DE LANZAMIENTO DE PROYECTO](https://github.com/marcy900/panaderiaIngSoftware/wiki/Contrato-de-inicio-de-lanzamiento-de-proyecto)
 ## [PLANEACIÓN]( )
 ## [ESTRUCTURA DE DESGLOSE DE PROYECTO](https://github.com/marcy900/panaderiaIngSoftware/wiki/Contrato-de-inicio-de-lanzamiento-de-proyecto)
 ## [DIAGRAMA DE ACTIVIDADES DE GANTT]( )
